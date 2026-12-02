@@ -1,0 +1,12 @@
+
+End-to-End GDPR Compliance, Cross-Border Transfer & DSAR Automation Engine
+
+Overview
+A production-style Privacy Engineering pipeline written in Python that automates Data Subject Access Request (DSAR) triage, enforces GDPR data minimization and storage limitation rules, detects cross-border transfer and encryption violations, and outputs structured audit logs for Data Protection Officers (DPOs).
+Core Compliance & Engineering Features
+• Data Minimization & Salted Pseudonymization (GDPR Art. 5(1)(c) & ISO 27002 Control 8.11): Drops non-essential attributes (gender) and applies environment-salted SHA-256 hashing to direct identifiers (first_name, last_name, email, ip_address) with normalized formatting so repeat lookups stay consistent.
+• Storage Limitation & Legal Hold Protection (GDPR Art. 5(1)(e) & ISO 27002 Control 8.10): Audits last_login_at timestamps against a retention cutoff, flags missing or future-dated anomalies, and automatically places a DSAR Hold on expired accounts with open Access, Portability, or Correction requests so data is never deleted prematurely.
+• 6-Right DSAR Triage & Zero-PII Erasure Stubs (GDPR Art. 15–21): Classifies and routes Access, Portability, Correction, Restriction, Objection, and Erasure requests into dedicated action queues—purging personal data for Article 17 Erasure requests while retaining a zero-PII compliance audit stub.
+• Cross-Border Transfer & Security Auditing (GDPR Chapter V & Art. 32): Flags EU resident records hosted outside EU cloud regions without valid transfer mechanisms (e.g., SCCs/Adequacy) and isolates records lacking encryption in transit.
+• Automated Audit Trail (JSON & Log Reporting): Generates timestamped execution logs (audit_log.txt) and a machine-readable audit_report.json summary ready for Power BI compliance dashboards.
+Tech Stack: Python (pandas, hashlib, logging, json) | Frameworks: GDPR (Articles 5, 15–21, 32 & Chapter V), ISO/IEC 27001 & 27701
