@@ -1,0 +1,28 @@
+{
+  "generated": "2026-11-27T21:11:56",
+  "rows_input": 1000,
+  "rows_final": 564,
+  "columns_hashed": [
+    "first_name",
+    "last_name",
+    "email",
+    "ip_address"
+  ],
+  "columns_dropped": [
+    "gender"
+  ],
+  "retention_cutoff": "2026-01-01",
+  "retention_expired": 856,
+  "invalid_or_future_login_dates": 12,
+  "dsar_by_type": {
+    "Correction": 182,
+    "Erasure": 169,
+    "Access": 169,
+    "Restriction": 166,
+    "Objection": 157,
+    "Portability": 157
+  },
+  "erased_rows_removed": 169,
+  "illegal_transfers_chapter_V": 104,
+  "no_encryption_in_transit": 513
+}

@@ -1,0 +1,41 @@
+2026-11-27 21:11:55,997 | WARNING: default salt in use. Set the GDPR_SALT environment variable.
+2026-11-27 21:11:56,005 | Rows loaded: 1000 | Columns: ['first_name', 'last_name', 'email', 'gender', 'ip_address', 'user_residency_country', 'server_host_region', 'transfer_mechanism', 'encryption_in_transit', 'last_login_at', 'request_type']
+2026-11-27 21:11:56,051 |   564 rows -> 1_final_hashed_minimized.csv
+2026-11-27 21:11:56,057 |   169 rows -> 2_dsar_access.csv
+2026-11-27 21:11:56,067 |   157 rows -> 3_dsar_portability.csv
+2026-11-27 21:11:56,075 |   182 rows -> 4_dsar_correction.csv
+2026-11-27 21:11:56,082 |   166 rows -> 5_dsar_restriction.csv
+2026-11-27 21:11:56,089 |   157 rows -> 6_dsar_objection.csv
+2026-11-27 21:11:56,091 |   169 rows -> 7_dsar_erasure_audit_stub.csv
+2026-11-27 21:11:56,106 |   856 rows -> 8_retention_expired.csv
+2026-11-27 21:11:56,114 |   569 rows -> 9_compliance_violations.csv
+2026-11-27 21:11:56,117 | === AUDIT REPORT ===
+{
+  "generated": "2026-11-27T21:11:56",
+  "rows_input": 1000,
+  "rows_final": 564,
+  "columns_hashed": [
+    "first_name",
+    "last_name",
+    "email",
+    "ip_address"
+  ],
+  "columns_dropped": [
+    "gender"
+  ],
+  "retention_cutoff": "2026-01-01",
+  "retention_expired": 856,
+  "invalid_or_future_login_dates": 12,
+  "dsar_by_type": {
+    "Correction": 182,
+    "Erasure": 169,
+    "Access": 169,
+    "Restriction": 166,
+    "Objection": 157,
+    "Portability": 157
+  },
+  "erased_rows_removed": 169,
+  "illegal_transfers_chapter_V": 104,
+  "no_encryption_in_transit": 513
+}
+2026-11-27 21:11:56,118 | Output folder: c:\Users\hp\Contacts\Desktop\SL_DB\gdpr_output
